@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  margin:0;
+  font-family:"Cairo",sans-serif;
+  background:#081B33;
+  color:white;
+}
+
+*{
+  box-sizing:border-box;
+}
