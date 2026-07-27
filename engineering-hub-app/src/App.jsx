@@ -1,18 +1,19 @@
-import Navbar from "./components/Navbar";
-import Hero from "./components/Hero";
-import Features from "./components/Features";
-import Courses from "./components/Courses";
-import Stats from "./components/Stats";
-import Footer from "./components/Footer";
+import AppRoutes from "./routes";
+
+import {
+  Navbar,
+  Footer,
+  ScrollProgress,
+} from "@/components/layout";
 
 function App() {
   return (
     <>
+      <ScrollProgress />
       <Navbar />
-      <Hero />
-      <Features />
-      <Courses />
-      <Stats />
+      <main className="min-h-screen bg-background text-foreground">
+        <AppRoutes />
+      </main>
       <Footer />
     </>
   );

@@ -7,4 +7,15 @@ export default defineConfig({
     react(),
     tailwindcss(),
   ],
+
+  server: {
+    port: 5173,
+    open: true,
+  },
+
+  resolve: {
+    alias: {
+      "@": "/src",
+    },
+  },
 });

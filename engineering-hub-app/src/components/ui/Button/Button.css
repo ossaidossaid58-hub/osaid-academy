@@ -1,0 +1,27 @@
+.button-glow {
+    position: relative;
+    overflow: hidden;
+}
+
+.button-glow::before {
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background: linear-gradient(
+        120deg,
+        transparent,
+        rgba(255,255,255,.2),
+        transparent
+    );
+
+    transform: translateX(-100%);
+
+    transition: .8s;
+}
+
+.button-glow:hover::before {
+    transform: translateX(100%);
+}

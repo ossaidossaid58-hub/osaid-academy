@@ -1,16 +1,28 @@
 @import "tailwindcss";
 
+:root{
+  --bg:#081B33;
+  --card:#102847;
+  --primary:#00C2FF;
+  --secondary:#22D3EE;
+  --gold:#FBBF24;
+  --text:#FFFFFF;
+  --text2:#CBD5E1;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
 html{
   scroll-behavior:smooth;
 }
 
 body{
-  margin:0;
   font-family:"Cairo",sans-serif;
-  background:#081B33;
-  color:white;
-}
-
-*{
-  box-sizing:border-box;
+  background:var(--bg);
+  color:var(--text);
+  overflow-x:hidden;
 }

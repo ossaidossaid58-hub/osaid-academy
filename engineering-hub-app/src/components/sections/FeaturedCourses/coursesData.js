@@ -1,0 +1,32 @@
+export const courses = [
+  {
+    id: 1,
+    title: "احتراف AutoCAD من الصفر",
+    instructor: "Eng. Ossaid",
+    students: 2400,
+    lessons: 58,
+    rating: 4.9,
+    level: "Beginner",
+    image: "/images/courses/autocad.jpg",
+  },
+  {
+    id: 2,
+    title: "Revit Architecture",
+    instructor: "Eng. Ossaid",
+    students: 1800,
+    lessons: 74,
+    rating: 4.8,
+    level: "Intermediate",
+    image: "/images/courses/revit.jpg",
+  },
+  {
+    id: 3,
+    title: "ETABS Professional",
+    instructor: "Eng. Ossaid",
+    students: 1500,
+    lessons: 61,
+    rating: 5,
+    level: "Advanced",
+    image: "/images/courses/etabs.jpg",
+  },
+];
